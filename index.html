@@ -3,24 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for MovieVideo AI">
-  <title>Privacy Policy — MovieVideo AI</title>
+  <meta name="description" content="MovieVideo AI — customer support, help, and privacy policy.">
+  <title>MovieVideo AI — Support</title>
   <style>
     :root {
       color-scheme: light dark;
       --fg: #1a1a1a;
       --muted: #555;
-      --bg: #fafafa;
+      --bg: #f4f6fa;
       --card: #fff;
       --border: #e5e5e5;
+      --accent: #3b7bff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --fg: #f0f0f0;
         --muted: #a8a8a8;
-        --bg: #121212;
-        --card: #1e1e1e;
-        --border: #333;
+        --bg: #070a12;
+        --card: #11172a;
+        --border: #2a3548;
+        --accent: #6cb6ff;
       }
     }
     * { box-sizing: border-box; }
@@ -33,177 +35,268 @@
       padding: 1.5rem clamp(1rem, 4vw, 2rem) 3rem;
     }
     main {
-      max-width: 42rem;
+      max-width: 44rem;
       margin: 0 auto;
+    }
+    .hero {
       background: var(--card);
       padding: clamp(1.25rem, 4vw, 2rem);
       border-radius: 12px;
       border: 1px solid var(--border);
+      margin-bottom: 1.25rem;
     }
     h1 {
-      font-size: clamp(1.5rem, 4vw, 1.85rem);
+      font-size: clamp(1.5rem, 4vw, 1.9rem);
       margin: 0 0 0.35em;
-      font-weight: 700;
+      font-weight: 800;
     }
-    .meta {
+    .tagline {
       color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 1.75rem;
+      margin: 0 0 1.25rem;
+      font-size: 1rem;
+    }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    section {
+      background: var(--card);
+      padding: clamp(1.25rem, 4vw, 1.75rem);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 1.25rem;
     }
     h2 {
-      font-size: 1.1rem;
-      margin: 1.5rem 0 0.5rem;
+      font-size: 1.15rem;
+      margin: 0 0 0.75rem;
+      font-weight: 700;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 1.25rem 0 0.4rem;
       font-weight: 650;
     }
     p, ul { margin: 0.65em 0; }
     ul { padding-left: 1.25rem; }
     li { margin: 0.35em 0; }
-    a { color: #0b6bcb; }
+    a { color: var(--accent); }
+    .contact-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      margin: 1rem 0;
+    }
+    .contact-box strong { display: block; margin-bottom: 0.35rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.65rem 1.1rem;
+      background: var(--accent);
+      color: #fff !important;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 650;
+      font-size: 0.95rem;
+    }
     @media (prefers-color-scheme: dark) {
-      a { color: #6cb6ff; }
+      .btn { color: #070a12 !important; }
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
     }
     .note {
       font-size: 0.88rem;
       color: var(--muted);
-      margin-top: 2rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
+      margin-top: 0.5rem;
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>Privacy Policy</h1>
-    <p class="meta"><strong>MovieVideo AI</strong><br>
-      Effective date: <time datetime="2026-05-11">May 11, 2026</time><br>
-      <!-- Replace with your contact details before publishing -->
-      Contact: <a href="mailto:privacy@example.com">privacy@example.com</a>
+    <header class="hero">
+      <h1>MovieVideo AI</h1>
+      <p class="tagline">
+        Official support page for the MovieVideo AI iOS app. Get help, contact us,
+        and read our privacy policy.
+      </p>
+      <nav class="toc" aria-label="Page sections">
+        <a href="#support">Support</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+  <section id="support" aria-labelledby="support-heading">
+    <h2 id="support-heading">Customer support</h2>
+    <p>
+      We are here to help with questions about MovieVideo AI, including video generation,
+      in-app purchases, account issues, bugs, and privacy requests.
     </p>
 
+    <div class="contact-box">
+      <strong>Email support (preferred)</strong>
+      <a href="mailto:taskandtrade7@gmail.com?subject=MovieVideo%20AI%20Support">taskandtrade7@gmail.com</a>
+      <br>
+      <a class="btn" href="mailto:taskandtrade7@gmail.com?subject=MovieVideo%20AI%20Support">Email us</a>
+    </div>
+
+    <h3>When you contact us, please include</h3>
+    <ul>
+      <li>Your device model and iOS version (for example, iPhone 15, iOS 18)</li>
+      <li>App version (shown in the app under <strong>App info</strong> on the home screen)</li>
+      <li>A short description of the issue and steps to reproduce it</li>
+      <li>Screenshots or screen recordings, if helpful</li>
+      <li>For purchase issues: the product you bought (5s, 10s, 15s, or 30s generation) and the approximate date</li>
+    </ul>
+
+    <h3>Response time</h3>
+    <p>
+      We aim to reply to support emails within <strong>2 business days</strong>.
+      Complex issues (refunds, data deletion, or technical investigations) may take longer.
+      Refunds for in-app purchases must be requested through Apple; we can help explain
+      your purchase and guide you to the correct process.
+    </p>
+
+    <h3>What we can help with</h3>
+    <ul>
+      <li>How to create videos (text-to-video, image-to-video, templates)</li>
+      <li>Generation failed, stuck, or missing output</li>
+      <li>Saving videos to Photos or finding History in the app</li>
+      <li>In-app purchase and pricing questions</li>
+      <li>Privacy, data deletion, and third-party AI processing questions</li>
+      <li>Reporting bugs or suggesting improvements</li>
+    </ul>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Frequently asked questions</h2>
+
+    <h3>How do I generate a video?</h3>
+    <p>
+      Open the app, tap <strong>Create my first video</strong> (or choose a template),
+      enter a prompt and settings, complete the in-app purchase for your chosen length,
+      and wait while the video is generated. Finished videos appear in <strong>History</strong>.
+    </p>
+
+    <h3>Why does the app ask for permission before generating?</h3>
+    <p>
+      Before your first generation, we ask you to agree that your prompt, settings, and
+      any images you select may be sent to our servers and to our AI video partner (Seedance)
+      to create your video. This is explained in the in-app consent screen and in our
+      <a href="#privacy">Privacy Policy</a> below.
+    </p>
+
+    <h3>My generation failed or is taking a long time</h3>
+    <p>
+      Generation can take several minutes depending on length and server load. Keep the
+      app open or return to History later. If it fails, try a shorter clip, check your
+      internet connection, and email us with your app version and what you tried.
+    </p>
+
+    <h3>How do I request a refund?</h3>
+    <p>
+      Purchases are processed by Apple. To request a refund, use
+      <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">reportaproblem.apple.com</a>
+      or your App Store purchase history. Contact us if you need help identifying your purchase.
+    </p>
+
+    <h3>How do I delete my data?</h3>
+    <p>
+      Videos saved in the app’s History are stored on your device; delete them in History
+      or remove the app to clear local data. Email us to ask about server-side data tied
+      to your requests, where applicable.
+    </p>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-heading">
+    <h2 id="privacy-heading">Privacy Policy</h2>
+    <p class="meta">
+      Effective date: <time datetime="2026-05-24">May 24, 2026</time>
+    </p>
     <p>
       This Privacy Policy describes how MovieVideo AI (“we”, “us”, or “our”) collects,
       uses, and shares information when you use our mobile application and related
       services (collectively, the “App”). By using the App, you agree to this policy.
-      If you do not agree, please do not use the App.
     </p>
 
-    <h2>1. Information we collect</h2>
+    <h3>1. Information we collect</h3>
     <ul>
       <li><strong>Content you provide.</strong> Text prompts, images, and other inputs
         you submit to generate videos are sent to our servers and to service providers
-        we use to run the App (for example, hosting and AI video generation).</li>
-      <li><strong>Purchase information.</strong> In-app purchases are processed by
-        Apple App Store or Google Play. We receive limited information from those
-        platforms (such as that a purchase occurred and product identifiers), not your
-        full payment card details.</li>
+        we use to run the App.</li>
+      <li><strong>Purchase information.</strong> In-app purchases on iOS are processed
+        by the Apple App Store. We receive limited information from Apple (such as that
+        a purchase occurred), not your full payment card details.</li>
       <li><strong>Device and technical data.</strong> We may collect diagnostic and
-        technical information needed to operate the App, such as app version, device
-        type, and error logs.</li>
-      <li><strong>Local data on your device.</strong> The App may store generated
-        videos and related metadata on your device (for example, in a history list)
-        so you can reopen or save them. This data stays on your device unless you
-        export or share it.</li>
-      <li><strong>Account data (if applicable).</strong> If the App uses sign-in or
-        sessions, we may process identifiers and profile information associated with
-        your account as described at registration.</li>
+        technical information needed to operate the App, such as app version and error logs.</li>
+      <li><strong>Local data on your device.</strong> The App may store generated videos
+        and history on your device until you delete them or remove the App.</li>
     </ul>
 
-    <h2>2. How we use information</h2>
+    <h3>2. Third-party AI services</h3>
+    <p>
+      Video generation uses automated AI systems operated by third parties. If you agree
+      in the app, we may send your prompt, settings, reference images you choose, and
+      a task identifier while processing runs to:
+    </p>
     <ul>
-      <li>To provide, maintain, and improve video generation and App features.</li>
-      <li>To process purchases and enforce license terms.</li>
-      <li>To secure the App, prevent abuse, and troubleshoot issues.</li>
-      <li>To comply with law and respond to lawful requests.</li>
+      <li><strong>Supabase</strong> — hosting, storage, and our backend API;</li>
+      <li><strong>Seedance</strong> (seedanceapi.org) — AI video generation provider.</li>
     </ul>
-
-    <h2>3. AI and third-party processing</h2>
     <p>
-      Video generation relies on automated systems and third-party infrastructure.
-      Inputs you send may be processed on servers operated by us or our vendors.
-      Do not submit sensitive personal data, confidential business information, or
-      content you do not have rights to use.
+      Do not submit sensitive personal data or content you do not have rights to use.
     </p>
 
-    <h2>4. Photo library and files</h2>
+    <h3>3. Photo library</h3>
     <p>
-      If you grant permission, the App may access your photo library or files so you
-      can pick images or save generated videos. You can change permissions in your
-      device settings. We do not access your gallery beyond what you explicitly select
-      for use in the App, except as needed to save exports you request.
+      With your permission, the App may access photos you select or save exports to your
+      library. You can change permissions in iOS Settings.
     </p>
 
-    <h2>5. Sharing of information</h2>
+    <h3>4. Sharing, retention, and security</h3>
     <p>
-      We share information with service providers who help us run the App (hosting,
-      analytics where used, payment platforms, and AI/video APIs), subject to
-      contractual safeguards. We may disclose information if required by law or to
-      protect rights, safety, and security. We do not sell your personal information
-      in the conventional “sale for money” sense; if we use analytics or ads in the
-      future, we will update this policy.
+      We share information with the service providers above to run the App. We retain
+      server data only as long as needed to provide the service and comply with law.
+      We use reasonable measures to protect information; no system is 100% secure.
     </p>
 
-    <h2>6. Retention</h2>
+    <h3>5. Children</h3>
     <p>
-      We retain server-side data only as long as needed to provide the service,
-      comply with law, and resolve disputes. Local history on your device remains
-      until you delete the App or clear app data. You may contact us to ask about
-      deletion of server-held data tied to your use, where applicable.
+      The App is not directed at children under 13. We do not knowingly collect personal
+      information from children.
     </p>
 
-    <h2>7. Security</h2>
+    <h3>6. Your rights and changes</h3>
     <p>
-      We use reasonable technical and organizational measures to protect information.
-      No method of transmission or storage is 100% secure.
+      Depending on where you live, you may have rights to access, correct, or delete
+      personal data. We may update this policy; the effective date will change when we do.
     </p>
+  </section>
 
-    <h2>8. Children</h2>
+  <section id="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
     <p>
-      The App is not directed at children under 13 (or the minimum age required in
-      your region). We do not knowingly collect personal information from children.
-      If you believe we have, please contact us and we will take appropriate steps.
+      <strong>Support &amp; privacy questions:</strong><br>
+      <a href="mailto:taskandtrade7@gmail.com">taskandtrade7@gmail.com</a>
     </p>
-
-    <h2>9. International users</h2>
-    <p>
-      If you use the App from outside the country where our servers or vendors are
-      located, your information may be transferred to and processed in other
-      countries where privacy laws may differ.
-    </p>
-
-    <h2>10. Your rights (EEA, UK, and similar regions)</h2>
-    <p>
-      Depending on where you live, you may have rights to access, correct, delete,
-      restrict, or object to certain processing of your personal data, and to lodge
-      a complaint with a supervisory authority. Contact us to exercise these rights
-      where they apply.
-    </p>
-
-    <h2>11. California residents</h2>
-    <p>
-      California residents may have additional rights under the CCPA/CPRA, including
-      to know, delete, and opt out of certain sharing. Contact us with requests; we
-      will verify and respond as required by law.
-    </p>
-
-    <h2>12. Changes</h2>
-    <p>
-      We may update this Privacy Policy from time to time. We will post the updated
-      version on this page and update the effective date. Continued use of the App
-      after changes means you accept the revised policy.
-    </p>
-
-    <h2>13. Contact</h2>
-    <p>
-      Questions about this policy: <!-- Replace before publishing -->
-      <a href="mailto:privacy@example.com">privacy@example.com</a>
-    </p>
-
     <p class="note">
-      <strong>Note for maintainers:</strong> Replace <code>privacy@example.com</code>
-      with a real address. Host this folder with GitHub Pages (repository
-      <strong>Settings → Pages → Branch /docs</strong>) or any static host, then set
-      <code>kPrivacyPolicyUrl</code> in the App to this page’s URL.
+      MovieVideo AI is available on the Apple App Store. For purchase and subscription
+      billing questions, Apple may also assist through your Apple ID account settings.
     </p>
+  </section>
+
   </main>
 </body>
 </html>
